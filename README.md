@@ -1,12 +1,5 @@
 # Oasis Public Site
-
-> Official public GitHub Pages repository for Oasis Lifestyles, LLC.
-
-<p align="left">
-  <a href="https://oasisbath.com/">Oasis Bath</a>
-</p>
-
----
+Official public GitHub Pages repository for <a href="https://oasisbath.com/">Oasis Lifestyles, LLC</a>
 
 ## About Oasis
 
@@ -35,7 +28,3 @@ It is intended to host public-facing pages such as application landing pages, pr
 These pages and related public materials are maintained by **Oasis Lifestyles, LLC** as part of its public transparency and policy communication practices.
 
 Questions regarding the materials published here may be directed to [support@oasisbath.com](mailto:support@oasisbath.com).
-
----
-
-<sub>Website: <a href="https://oasisbath.com/">oasisbath.com</a></sub>
