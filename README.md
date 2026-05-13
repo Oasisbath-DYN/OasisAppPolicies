@@ -1,5 +1,5 @@
 # Oasis Public Site
-Official public GitHub Pages repository for <a href="https://oasisbath.com/">Oasis Lifestyles, LLC</a>
+Official GitHub Pages repository for <a href="https://oasisbath.com/">Oasis Lifestyles, LLC</a>.
 
 ## About Oasis
 
@@ -9,9 +9,9 @@ That same standard informs the public information published here. This repositor
 
 ## Purpose of This Repository
 
-This repository is the source for a public GitHub Pages site associated with Oasis-operated software and related digital services.
+This repository powers a small GitHub Pages site for Oasis-operated applications.
 
-It is intended to host public-facing pages such as application landing pages, privacy policies, and other supporting documentation where appropriate.
+It hosts privacy policies and other public documentation needed for reference or platform review.
 
 > [!IMPORTANT]
 > The materials in this repository apply to Oasis software and digital services. They are not product manuals, warranty materials, or usage guidance for physical bath products.
@@ -20,11 +20,12 @@ It is intended to host public-facing pages such as application landing pages, pr
 
 | Area | Purpose |
 | --- | --- |
-| GitHub Pages site | Public-facing pages for Oasis-operated applications and services. |
-| Privacy documentation | Policies and related reference material required for public access or platform review. |
+| Published site | Landing pages and policy pages for Oasis-operated applications. |
+| Privacy documentation | Public policy materials required for access, reference, or app review. |
+| Repository | Source for the GitHub Pages content published from this project. |
 
 ## Stewardship
 
-These pages and related public materials are maintained by **Oasis Lifestyles, LLC** as part of its public transparency and policy communication practices.
+These materials are maintained by **Oasis Lifestyles, LLC**.
 
-Questions regarding the materials published here may be directed to [support@oasisbath.com](mailto:support@oasisbath.com).
+Questions about the published materials may be directed to [support@oasisbath.com](mailto:support@oasisbath.com).
